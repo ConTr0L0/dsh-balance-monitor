@@ -34,7 +34,7 @@ type ButtonProps = { onClick?: () => void; disabled?: boolean; variant?: string;
 let PrimitivesModal: ((props: ModalProps) => ReactNode) | null = null;
 let PrimitivesButton: ((props: ButtonProps) => ReactNode) | null = null;
 try {
-  const primitives = require("@deepseek-ai/dsh-client-ui-primitives");
+  const primitives = require("@deepseek-ai/dsh-client-ui-primitives/client");
   PrimitivesModal = (primitives?.Modal ?? null) as typeof PrimitivesModal;
   PrimitivesButton = (primitives?.Button ?? null) as typeof PrimitivesButton;
 } catch {
